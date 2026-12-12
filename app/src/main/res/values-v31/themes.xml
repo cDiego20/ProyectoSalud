@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Pulso.Starting" parent="Theme.Pulso">
+        <item name="android:windowSplashScreenBackground">@color/hero_base</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

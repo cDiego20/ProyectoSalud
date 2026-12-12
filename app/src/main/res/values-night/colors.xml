@@ -1,0 +1,35 @@
+<resources>
+    <color name="background">#19141F</color>
+    <color name="surface">#261D2C</color>
+    <color name="ink">#F7EDF8</color>
+    <color name="muted">#CFBCD3</color>
+    <color name="border">#4E3B58</color>
+    <color name="brand">#F0B9F2</color>
+    <color name="on_brand">#401749</color>
+    <color name="on_primary_container">#F6DDF8</color>
+    <color name="primary_container">#422A49</color>
+    <color name="surface_variant">#33263C</color>
+    <color name="hero_base">#35213D</color>
+    <color name="hero_edge">#60375F</color>
+    <color name="hero_ink">#FFF9FD</color>
+    <color name="hero_muted">#F2DDF0</color>
+    <color name="hero_line">#EAC9ED</color>
+    <color name="hero_grid">#896889</color>
+    <color name="hero_button">#F3DDF3</color>
+    <color name="hero_button_text">#512454</color>
+    <color name="sugar">#FFBE8E</color>
+    <color name="sugar_bg">#423024</color>
+    <color name="pressure">#DED0FF</color>
+    <color name="pressure_bg">#362D50</color>
+    <color name="oxygen">#9DDDCF</color>
+    <color name="oxygen_bg">#203B37</color>
+    <color name="diastolic_line">#FFBF8A</color>
+    <color name="danger">#FFB6C0</color>
+    <color name="danger_bg">#4D2634</color>
+    <color name="ripple">#3BF0B9F2</color>
+    <color name="ripple_on_brand">#33401749</color>
+    <color name="ripple_hero">#30512454</color>
+    <color name="ripple_danger">#45FFB6C0</color>
+    <color name="tour_scrim">#C0130F1A</color>
+    <color name="tour_ring">#F5D1F9</color>
+</resources>

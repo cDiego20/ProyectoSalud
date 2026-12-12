@@ -1,0 +1,117 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="66dp"
+            android:gravity="center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp">
+
+            <ImageButton
+                android:id="@+id/back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_back"
+                android:visibility="gone" />
+
+            <ImageButton
+                android:id="@+id/top_landing"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/return_to_landing"
+                android:src="@drawable/ic_home"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/top_title"
+                style="@style/SectionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/top_help"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/help_title"
+                android:src="@drawable/ic_help"
+                android:visibility="gone" />
+
+            <ImageButton
+                android:id="@+id/top_add"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/new_reading"
+                android:src="@drawable/ic_plus"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/page"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <LinearLayout
+            android:id="@+id/bottom_nav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/surface"
+            android:visibility="gone">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/border" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp">
+
+                <Button
+                    android:id="@+id/nav_home"
+                    style="@style/NavButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:drawableTop="@drawable/ic_dashboard"
+                    android:text="@string/nav_home" />
+
+                <Button
+                    android:id="@+id/nav_history"
+                    style="@style/NavButton"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:drawableTop="@drawable/ic_history"
+                    android:text="@string/history_title" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <include layout="@layout/home_tour" />
+
+</FrameLayout>

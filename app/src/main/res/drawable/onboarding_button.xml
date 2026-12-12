@@ -1,0 +1,8 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/ripple_hero">
+    <item>
+        <shape>
+            <solid android:color="@color/hero_button" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+</ripple>

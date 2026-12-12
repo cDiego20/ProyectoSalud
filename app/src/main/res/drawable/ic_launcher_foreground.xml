@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M37,33L71,33Q76,33 76,38L76,70Q76,75 71,75L37,75Q32,75 32,70L32,38Q32,33 37,33Z"
+        android:fillColor="@color/hero_button" />
+    <path android:pathData="M38,54L46,54L51,45L56,63L61,51L64,54L70,54"
+        android:strokeWidth="3.5" android:strokeColor="@color/hero_button_text"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

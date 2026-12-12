@@ -1,0 +1,169 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="22dp">
+
+            <TextView
+                android:id="@+id/form_caption"
+                style="@style/Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                style="@style/FieldLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/form_date_heading" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:baselineAligned="false">
+
+                <Button
+                    android:id="@+id/recorded_date"
+                    style="@style/SecondaryButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/recorded_time"
+                    style="@style/SecondaryButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView style="@style/SectionTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:accessibilityHeading="true"
+                    android:text="@string/form_pressure" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" android:baselineAligned="false">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="10dp"
+                        android:orientation="vertical">
+                        <TextView style="@style/FieldLabel" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:labelFor="@id/systolic"
+                            android:text="@string/systolic" />
+                        <EditText android:id="@+id/systolic" style="@style/Field"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp" android:hint="120" android:inputType="number"
+                            android:maxLength="3" android:imeOptions="actionNext" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/FieldLabel" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:labelFor="@id/diastolic"
+                            android:text="@string/diastolic" />
+                        <EditText android:id="@+id/diastolic" style="@style/Field"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp" android:hint="80" android:inputType="number"
+                            android:maxLength="3" android:imeOptions="actionNext" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView style="@style/SectionTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                    android:labelFor="@id/oxygen" android:text="@string/form_oxygen" />
+                <EditText android:id="@+id/oxygen" style="@style/Field"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:hint="98" android:inputType="numberDecimal"
+                    android:digits="0123456789,." android:maxLength="6" android:imeOptions="actionNext" />
+
+                <TextView style="@style/SectionTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                    android:labelFor="@id/glucose" android:text="@string/form_glucose" />
+                <EditText android:id="@+id/glucose" style="@style/Field"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:hint="95" android:inputType="numberDecimal"
+                    android:digits="0123456789,." android:maxLength="6" android:imeOptions="actionNext"
+                    android:nextFocusForward="@+id/reading_note" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/FieldLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:labelFor="@id/reading_note"
+                android:text="@string/note_optional" />
+
+            <EditText
+                android:id="@id/reading_note"
+                style="@style/Field"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="start|top"
+                android:hint="@string/note_hint"
+                android:inputType="textCapSentences|textMultiLine"
+                android:maxLength="180"
+                android:singleLine="false"
+                android:minLines="2"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp" />
+
+            <TextView
+                android:id="@+id/form_error"
+                android:accessibilityLiveRegion="polite"
+                style="@style/Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/danger"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/border" />
+
+        <Button
+            android:id="@+id/save"
+            style="@style/PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="9dp"
+            android:layout_marginBottom="9dp"
+            android:text="@string/save" />
+    </LinearLayout>
+</LinearLayout>
